@@ -6,6 +6,7 @@ document.getElementById("orderForm").addEventListener("submit", function(e) {
   const phone = document.getElementById("phone").value;
   const size = document.getElementById("size").value;
   const style = document.getElementById("style").value;
+  const image=document.getElementById("photo").file
   const frame = document.getElementById("frame").checked ? "Yes" : "No";
   const urgent = document.getElementById("urgent").checked ? "Yes" : "No";
 
@@ -17,6 +18,7 @@ document.getElementById("orderForm").addEventListener("submit", function(e) {
   📧 Email: ${email}
   📱 Phone: ${phone}
   📏 Size: ${size}
+     image:${image}
   🎨 Style: ${style}
   🖼 Frame: ${frame}
   ⏳ Urgent: ${urgent}`;
