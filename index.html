@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lavanya Portraits</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Lavanya Portraits</h1>
+    <p>Customized Pencil Portraits for Your Special Moments</p>
+    <nav>
+      <a href="#gallery">Gallery</a>
+      <a href="#order">Order</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Gallery -->
+  <section id="gallery">
+    <h2>My Artwork</h2>
+    <div class="gallery">
+      <img src="1755750936106.jpg" alt="Portrait 1">
+      <img src="1755750936155.jpg" alt="Portrait 2">
+      <img src="1755750936212.jpeg" alt="Portrait 3">
+    </div>
+  </section>
+
+  <!-- Order Form -->
+  <section id="order">
+    <h2>Place Your Order</h2>
+    <form id="orderForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <input type="tel" id="phone" placeholder="Your Phone Number" required>
+
+      <label>Choose Size:</label>
+      <select id="size">
+        <option value="A4">A4</option>
+        <option value="A3">A3</option>
+        <option value="A2">A2</option>
+      </select>
+
+      <label>Style:</label>
+      <select id="style">
+        <option value="Single Portrait">Single Portrait</option>
+        <option value="Couple Portrait">Couple Portrait</option>
+        <option value="Family Portrait">Family Portrait</option>
+      </select>
+
+      <label>Upload Photo:</label>
+      <input type="file" id="photo" accept="image/*" required>
+
+      <label>
+        <input type="checkbox" id="frame"> With Frame
+      </label>
+      <label>
+        <input type="checkbox" id="urgent"> Urgent Delivery
+      </label>
+
+      <button type="submit">Place Order on WhatsApp</button>
+    </form>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>📞 WhatsApp: <a href="https://wa.me/919384345746" target="_blank">+91 9384345746</a></p>
+    <p>📷 Instagram: <a href="https://www.instagram.com/ulloor_artist?igsh=ZWxmOHY0aXdxNWIz" target="_blank">Ulloor_artist</a></p>
+    <p>✉️ Email: <a href="ulloor_artist@gmail.com">ulloor_artist@gmail.com</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Lavanya Portraits | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
